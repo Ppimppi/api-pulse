@@ -1,4 +1,4 @@
 window.TOOLKIT_CONFIG = {
-    tool: "json-lens",
+    tool: "api-pulse",
     apiBase: "https://toolkit-server.vercel.app"
 };
